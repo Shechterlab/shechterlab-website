@@ -1,0 +1,17 @@
+schema: hugoblox/author/v1
+slug: angela-sem
+weight: 8
+name:
+  display: Angela Sem
+  family: Sem
+role: PhD Rotation Student
+bio: Rotation student working on FUS arginine methylation and liquid-liquid phase separation.
+affiliations:
+  - name: Albert Einstein College of Medicine
+interests:
+  - FUS
+  - Arginine methylation
+  - Liquid-liquid phase separation
+user_groups:
+  - PhD Rotation Student
+  - Current

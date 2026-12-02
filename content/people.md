@@ -66,7 +66,7 @@ sections:
       text: |
         **Rotation students**
 
-        Paromita Mukherjee (2010) &ensp;·&ensp; Sara Rouhanifard (2010) &ensp;·&ensp; Jason Ford (2010) &ensp;·&ensp; Penelope Ruiz (2012) &ensp;·&ensp; Yizhou Zhu (2012) &ensp;·&ensp; Michael Lesser (2012) &ensp;·&ensp; Sean Healton (2013) &ensp;·&ensp; Chayim Goldberg (2013) &ensp;·&ensp; Karishma Smart (2015) &ensp;·&ensp; Prasoon Jaya (2018) &ensp;·&ensp; Harmony Ketchum (2019) &ensp;·&ensp; Victor Paulino (2019) &ensp;·&ensp; Michael Broussalian (2024) &ensp;·&ensp; Samantha Ciervo (MSTP rotation, 2024) &ensp;·&ensp; Noah Jacobs (MSTP rotation, 2025) &ensp;·&ensp; Shanivi Srikonda (MSTP rotation, 2026)
+        Paromita Mukherjee (2010) &ensp;·&ensp; Sara Rouhanifard (2010) &ensp;·&ensp; Jason Ford (2010) &ensp;·&ensp; Penelope Ruiz (2012) &ensp;·&ensp; Yizhou Zhu (2012) &ensp;·&ensp; Michael Lesser (2012) &ensp;·&ensp; Sean Healton (2013) &ensp;·&ensp; Chayim Goldberg (2013) &ensp;·&ensp; Karishma Smart (2015) &ensp;·&ensp; Prasoon Jaya (2018) &ensp;·&ensp; Harmony Ketchum (2019) &ensp;·&ensp; Victor Paulino (2019) &ensp;·&ensp; Michael Broussalian (2024) &ensp;·&ensp; Samantha Ciervo (MSTP rotation, 2024) &ensp;·&ensp; Noah Jacobs (MSTP rotation, 2025) &ensp;·&ensp; Shanivi Srikonda (MSTP rotation, 2026) &ensp;·&ensp; Jack Loughney (2026)
 
         **Undergraduate and high school trainees**
 
