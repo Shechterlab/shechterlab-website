@@ -6,7 +6,7 @@ authors:
 - "Angela Sem"
 summary: "Angela joins for her Block II PhD rotation, working on arginine methylation of FUS and what it does to liquid-liquid phase separation."
 image:
-  filename: "lab/lab-photo-2026.jpg"
+  filename: "news/welcome-angela-sem-2026.jpg"
   focal_point: Smart
 ---
 
